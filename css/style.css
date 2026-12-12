@@ -52,3 +52,58 @@ footer {
     color: white;
     font-size: 0.9rem;
 }
+/* Mobile responsive styling */
+@media (max-width: 768px) {
+
+    /* Smaller headings on mobile */
+    h1 {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    /* Adjust navbar branding */
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+    /* Prevent cards from feeling cramped */
+    .card {
+        margin-bottom: 15px;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+
+    /* Improve spacing on smaller screens */
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    /* Make buttons easier to use on phones */
+    .btn {
+        margin-bottom: 8px;
+    }
+
+    /* Adjust footer text */
+    footer {
+        text-align: center;
+        padding: 15px;
+    }
+}
+
+/* Extra-small mobile screens */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+}
