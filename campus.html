@@ -20,7 +20,7 @@
         <div class="container">
             <a class="navbar-brand" href="index.html">CampusConnect</a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
@@ -35,56 +35,58 @@
         </div>
     </nav>
 
-    <!-- Campus resources content -->
-    <main class="container py-5">
 
-        <section class="text-center mb-5">
+<!-- Campus resources content -->
+<main class="container py-5 resources-page">
+
+    <!-- Resources introduction -->
+    <section class="resources-hero mb-5">
+        <div>
+            <p class="resources-eyebrow">STUDENT RESOURCE DIRECTORY</p>
             <h1>Campus Resources</h1>
-            <p class="lead">Find helpful resources and information to make your college experience easier.</p>
-        </section>
+            <p class="lead">Everything you need to make your college experience easier, all in one place.</p>
+        </div>
+    </section>
 
-        <!-- Campus resource cards -->
-        <section class="row g-4">
+    <!-- Resource directory -->
+    <section class="resource-directory">
 
-            <div class="col-md-6">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h2 class="card-title h4">Library and Study Spaces</h2>
-                        <p class="card-text">Explore study areas, library resources, and places to work on assignments around campus.</p>
-                    </div>
-                </div>
+        <div class="resource-item">
+            <span class="resource-number">01</span>
+            <div>
+                <h2>Library and Study Spaces</h2>
+                <p>Explore study areas, library resources, and places to work on assignments around campus.</p>
             </div>
+        </div>
 
-            <div class="col-md-6">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h2 class="card-title h4">Dining Services</h2>
-                        <p class="card-text">Find information about campus dining options and places to grab a meal between classes.</p>
-                    </div>
-                </div>
+        <div class="resource-item">
+            <span class="resource-number">02</span>
+            <div>
+                <h2>Dining Services</h2>
+                <p>Find information about campus dining options and places to grab a meal between classes.</p>
             </div>
+        </div>
 
-            <div class="col-md-6">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h2 class="card-title h4">Academic Support</h2>
-                        <p class="card-text">Discover academic assistance, advising, and resources to help you succeed in your courses.</p>
-                    </div>
-                </div>
+        <div class="resource-item">
+            <span class="resource-number">03</span>
+            <div>
+                <h2>Academic Support</h2>
+                <p>Discover academic assistance, advising, and resources to help you succeed in your courses.</p>
             </div>
+        </div>
 
-            <div class="col-md-6">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h2 class="card-title h4">Student Services</h2>
-                        <p class="card-text">Find useful student services and campus information in one convenient location.</p>
-                    </div>
-                </div>
+        <div class="resource-item">
+            <span class="resource-number">04</span>
+            <div>
+                <h2>Student Services</h2>
+                <p>Find useful student services and campus information in one convenient location.</p>
             </div>
+        </div>
 
-        </section>
+    </section>
 
-    </main>
+</main>
+
 
     <!-- Footer -->
     <footer class="text-center py-4">

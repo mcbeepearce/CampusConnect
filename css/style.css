@@ -1,61 +1,100 @@
 
+/* CampusConnect color palette */
+:root {
+    --abbey-red: #8F1028;
+    --abbey-dark: #171717;
+    --abbey-gold: #D6AD60;
+    --background: #F7F4EE;
+    --white: #FFFFFF;
+    --text: #292929;
+}
+
 /* General page styling */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
-    color: #222;
+    background-color: var(--background);
+    color: var(--text);
 }
 
 /* Navigation bar */
 .navbar {
-    background-color: #171717 !important;
+    background-color: var(--abbey-dark) !important;
+    border-bottom: 3px solid var(--abbey-gold);
 }
 
 .navbar-brand {
     font-weight: bold;
     font-size: 1.4rem;
+    color: var(--white) !important;
 }
 
-/* Homepage heading */
+.nav-link {
+    color: #EEEEEE !important;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--abbey-gold) !important;
+}
+
+/* Headings */
 h1 {
-    color: #B5122B;
+    color: var(--abbey-red);
+    font-weight: bold;
+}
+
+h2 {
+    color: var(--abbey-dark);
     font-weight: bold;
 }
 
 /* Feature cards */
 .card {
+    background-color: var(--white);
     border: none;
-    border-top: 4px solid #B5122B;
+    border-top: 4px solid var(--abbey-red);
     border-radius: 10px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
-    transition: transform 0.2s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.09);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .card:hover {
     transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.14);
+}
+
+.card-title {
+    color: var(--abbey-red);
+    font-weight: bold;
 }
 
 /* Buttons */
 .btn-primary {
-    background-color: #B5122B;
-    border-color: #B5122B;
+    background-color: var(--abbey-red);
+    border-color: var(--abbey-red);
 }
 
 .btn-primary:hover {
-    background-color: #8F0E22;
-    border-color: #8F0E22;
+    background-color: #700C20;
+    border-color: #700C20;
+}
+
+/* Gold accent */
+.gold-accent {
+    color: var(--abbey-gold);
 }
 
 /* Footer */
 footer {
-    background-color: #171717;
-    color: white;
+    background-color: var(--abbey-dark);
+    color: var(--white);
+    border-top: 3px solid var(--abbey-gold);
     font-size: 0.9rem;
 }
-/* Mobile responsive styling */
-@media (max-width: 768px) {
 
-    /* Smaller headings on mobile */
+/* Tablet and mobile styling */
+@media (max-width: 768px) {
     h1 {
         font-size: 1.8rem;
         text-align: center;
@@ -65,12 +104,10 @@ footer {
         font-size: 1.4rem;
     }
 
-    /* Adjust navbar branding */
     .navbar-brand {
         font-size: 1.2rem;
     }
 
-    /* Prevent cards from feeling cramped */
     .card {
         margin-bottom: 15px;
     }
@@ -79,25 +116,21 @@ footer {
         transform: none;
     }
 
-    /* Improve spacing on smaller screens */
     .container {
         padding-left: 15px;
         padding-right: 15px;
     }
 
-    /* Make buttons easier to use on phones */
     .btn {
         margin-bottom: 8px;
     }
 
-    /* Adjust footer text */
     footer {
         text-align: center;
         padding: 15px;
     }
 }
 
-/* Extra-small mobile screens */
 @media (max-width: 480px) {
     h1 {
         font-size: 1.5rem;
@@ -105,5 +138,288 @@ footer {
 
     .navbar-brand {
         font-size: 1.1rem;
+    }
+}
+
+/* Homepage welcome banner */
+.welcome-banner {
+    background: linear-gradient(135deg, #8F1028, #5F0B1B);
+    color: white;
+    padding: 55px 25px;
+    border-radius: 12px;
+    border-bottom: 5px solid var(--abbey-gold);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.welcome-banner h1 {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.welcome-banner p {
+    color: #F5F0E8;
+    margin-bottom: 0;
+    font-size: 1.2rem;
+}
+
+/* Mobile welcome banner */
+@media (max-width: 768px) {
+    .welcome-banner {
+        padding: 40px 18px;
+    }
+
+    .welcome-banner h1 {
+        font-size: 1.8rem;
+    }
+
+    .welcome-banner p {
+        font-size: 1rem;
+    }
+}
+/* Homepage feature card styling */
+.feature-card {
+    border-top-width: 6px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.feature-card .card-body {
+    padding: 1.5rem;
+}
+
+/* Individual card accent colors */
+.student-card {
+    border-top-color: var(--abbey-red);
+}
+
+.weather-card {
+    border-top-color: var(--abbey-gold);
+}
+
+.resources-card {
+    border-top-color: var(--abbey-dark);
+}
+
+/* Card hover effects */
+.feature-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+}
+
+.feature-card .card-title {
+    margin-bottom: 1rem;
+}
+
+/* Disable card movement on mobile */
+@media (max-width: 768px) {
+    .feature-card:hover {
+        transform: none;
+    }
+}
+
+/* Keep the footer at the bottom of the page */
+html, body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+/* Vertically center homepage content */
+
+/* Center homepage content as one group */
+.homepage-main {
+    flex: 1;
+    display: grid;
+    align-content: center;
+    gap: 2rem;
+}
+
+/* Remove extra spacing between homepage sections */
+.homepage-main .welcome-banner {
+    margin-bottom: 0 !important;
+}
+
+/* Student Life page design */
+.student-hero {
+    background: linear-gradient(135deg, #8F1028, #5F0B1B);
+    color: white;
+    padding: 45px 25px;
+    border-radius: 12px;
+    border-bottom: 5px solid var(--abbey-gold);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.student-hero h1 {
+    color: white;
+    font-size: 2.5rem;
+}
+
+.student-hero p {
+    color: #F5F0E8;
+    margin-bottom: 0;
+}
+
+/* Student Life feature cards */
+.student-feature {
+    border: none;
+    border-left: 6px solid var(--abbey-red);
+    border-radius: 12px;
+    background-color: white;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.student-feature .card-body {
+    padding: 1.75rem;
+}
+
+.student-feature .card-title {
+    color: var(--abbey-red);
+}
+
+.student-feature:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.13);
+}
+
+/* Individual category accents */
+.clubs-card {
+    border-left-color: var(--abbey-red);
+}
+
+.activities-card {
+    border-left-color: var(--abbey-gold);
+}
+
+.athletics-card {
+    border-left-color: #526B85;
+}
+
+.community-card {
+    border-left-color: #47745B;
+}
+
+/* Small category labels */
+.student-label {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background-color: #F7F4EE;
+    color: var(--abbey-red);
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* Mobile styling */
+@media (max-width: 768px) {
+    .student-hero {
+        padding: 35px 18px;
+    }
+
+    .student-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .student-feature:hover {
+        transform: none;
+    }
+}
+/* Campus Resources page */
+.resources-hero {
+    background: #171717;
+    padding: 40px;
+    border-radius: 12px;
+    border-left: 7px solid var(--abbey-gold);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.resources-hero h1 {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+}
+
+.resources-hero .lead {
+    color: #EEEEEE;
+    margin-bottom: 0;
+}
+
+.resources-eyebrow {
+    color: var(--abbey-gold);
+    font-weight: bold;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+/* Resource directory layout */
+.resource-directory {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.resource-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-bottom: 3px solid #E5DED2;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resource-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 16px rgba(0, 0, 0, 0.11);
+}
+
+.resource-number {
+    color: var(--abbey-red);
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-right: 2px solid var(--abbey-gold);
+    padding-right: 15px;
+}
+
+.resource-item h2 {
+    color: var(--abbey-dark);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.resource-item p {
+    color: #555555;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+/* Responsive resource directory */
+@media (max-width: 768px) {
+    .resources-hero {
+        padding: 30px 22px;
+    }
+
+    .resources-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .resource-directory {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-item:hover {
+        transform: none;
     }
 }

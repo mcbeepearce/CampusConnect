@@ -22,8 +22,7 @@
         <div class="container">
             <a class="navbar-brand" href="index.html">CampusConnect</a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">                <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse" id="navbarNav">
@@ -45,48 +44,53 @@
         </div>
     </nav>
 
-    <!-- Main homepage content -->
-    <main class="container py-5">
-        <section class="text-center mb-5">
-            <h1>Welcome to CampusConnect</h1>
-            <p class="lead">Your connection to life at Belmont Abbey College.</p>
-        </section>
+<!-- Main homepage content -->
+<main class="container py-5 homepage-main">
+        <section class="welcome-banner text-center mb-5">
+        <h1>Welcome to CampusConnect</h1>
+        <p class="lead">Your connection to life at Belmont Abbey College.</p>
+    </section>
+</main>
 
-        <!-- Feature cards -->
-        <section class="row g-4">
 
-            <div class="col-md-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h2 class="card-title h4">Student Life</h2>
-                        <p class="card-text">Discover student activities, campus involvement, and opportunities to connect.</p>
-                        <a href="student-life.html" class="btn btn-primary">Explore Student Life</a>
-                    </div>
-                </div>
+<!-- Feature cards -->
+<section class="row g-4">
+
+    <!-- Student Life Card -->
+    <div class="col-md-4">
+        <div class="card feature-card student-card h-100">
+            <div class="card-body">
+                <h2 class="card-title h4">Student Life</h2>
+                <p class="card-text">Discover student activities, campus involvement, and opportunities to connect.</p>
+                <a href="student-life.html" class="btn btn-primary">Explore Student Life</a>
             </div>
+        </div>
+    </div>
 
-            <div class="col-md-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h2 class="card-title h4">Weather</h2>
-                        <p class="card-text">Check local weather conditions and plan your day on campus.</p>
-                        <a href="weather.html" class="btn btn-primary">View Weather</a>
-                    </div>
-                </div>
+    <!-- Weather Card -->
+    <div class="col-md-4">
+        <div class="card feature-card weather-card h-100">
+            <div class="card-body">
+                <h2 class="card-title h4">Weather</h2>
+                <p class="card-text">Check local weather conditions and plan your day on campus.</p>
+                <a href="weather.html" class="btn btn-primary">View Weather</a>
             </div>
+        </div>
+    </div>
 
-            <div class="col-md-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h2 class="card-title h4">Campus Resources</h2>
-                        <p class="card-text">Find useful campus information, study spaces, and student resources.</p>
-                        <a href="campus.html" class="btn btn-primary">Explore Resources</a>
-                    </div>
-                </div>
+    <!-- Campus Resources Card -->
+    <div class="col-md-4">
+        <div class="card feature-card resources-card h-100">
+            <div class="card-body">
+                <h2 class="card-title h4">Campus Resources</h2>
+                <p class="card-text">Find useful campus information, study spaces, and student resources.</p>
+                <a href="campus.html" class="btn btn-primary">Explore Resources</a>
             </div>
+        </div>
+    </div>
 
-        </section>
-    </main>
+</section>
+</main>
 
     <!-- Footer -->
     <footer class="text-center py-4">
